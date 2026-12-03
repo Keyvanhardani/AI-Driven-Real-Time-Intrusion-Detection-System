@@ -71,3 +71,14 @@ cd AI-Driven-Real-Time-Intrusion-Detection-System
 pip install -r requirements.txt
 
 Changelog:: V1.0.1
+
+## License
+
+Copyright (c) 2024-2026 Keyvan Hardani ([Hardani](https://hardani.de)), Munich.
+
+Licensed under [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/), see [LICENSE](LICENSE).
+Non-commercial use and unchanged redistribution with attribution are permitted. Commercial use and the
+distribution of modified versions require a written licence: [hardani.de/kontakt](https://hardani.de/kontakt/).
+
+This licence applies from 3 December 2026. Earlier versions were published under the MIT License and remain
+available under those terms to anyone who obtained them.
